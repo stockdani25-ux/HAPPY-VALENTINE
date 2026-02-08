@@ -207,7 +207,7 @@ function initializeMessage() {
         `;
         
         // Add skip button event listener
-        const skipBtn = pageScreen.querySelector('skip-btn');
+        const skipBtn = pageScreen.querySelector('skipBtn');
         if (skipBtn) {
             skipBtn.addEventListener('click', skipTypewriter);
         }
@@ -322,35 +322,35 @@ function startPhotoShow() {
     // Foto lokal dari folder images
     const photos = [
         {
-            text: 'Our First Date 💕',
+            text: '💕',
             image: './images/poto 2.jpg'
         },
         {
-            text: 'Birthday Moment 🎂',
+            text: '🤩',
             image: './images/poto 3.jpg'
         },
         {
-            text: 'Adventure Time 🌟',
+            text: '🤗',
             image: './images/poto 4.jpg'
         },
         {
-            text: 'Cozy Together ❤️',
+            text: '❤️',
             image: './images/poto 5.jpg'
         },
         {
-            text: 'Sweet Memories 🥰',
+            text: '🥰',
             image: './images/poto 6.jpg'
         },
         {
-            text: 'Laugh Together 😂',
+            text: '😮',
             image: './images/poto 7.jpg'
         },
         {
-            text: 'Perfect Day ☀️',
+            text: '☀️',
             image: './images/poto1.jpg'
         },
         {
-            text: 'Love Forever 💖',
+            text: '💖',
             image: './images/POTO 9.jpg'
         }
     ];
@@ -1190,4 +1190,5 @@ function handleContinueNavigation() {
         default:
             showScreen('main');
     }
+
 }
